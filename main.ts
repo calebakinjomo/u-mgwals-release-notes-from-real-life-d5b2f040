@@ -3,7 +3,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "v1.0.3 — Fixed: tupperware lids now match their boxes. Known issue: 14 lids remain, 0 boxes, 1 drawer in denial.";
+  "v1.0.3 — Fixed: tupperware lids now match their boxes. Known issue: 14 lids, 0 boxes, 1 drawer in denial.";
 
 // Count code points (not UTF-16 units) so the gate matches the
 // judge's UTF-8 character count even if the line gains astral chars.
